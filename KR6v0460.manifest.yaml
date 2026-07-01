@@ -1,0 +1,340 @@
+canonical_identifier: bkk:krp/KR6v0460/v1
+canonical_location: https://kanripo.org/bkk/KR6v0460/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 解深密經疏（補篇）
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/CC/CC003/CC003n0003.xml
+    old_id: CC003n0003
+  edition:
+    short: bkk
+editions:
+- short: 選集
+  label: 選集
+  source_xml_id: wit.orig
+- short: CC
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0460_000.yaml, hash: 'sha256:8219fc3611371a4617bf9962dbbad5cd76f2dcd0e8893b2215aec3b789734e8e'}
+  - {seq: 1, filename: KR6v0460_001.yaml, hash: 'sha256:7e45e23527525bd0ea29d022af8d1b24506808e0dd9e7299e7abc456e02ddde0'}
+  - {seq: 2, filename: KR6v0460_002.yaml, hash: 'sha256:41585c2e8c03cb3f67a98385b485aa583a5bf055c425594456f6058bfde51907'}
+  - {seq: 3, filename: KR6v0460_003.yaml, hash: 'sha256:56c9d64722606bc474ea948c5ae5a8401455fe015671cc6587c7950a0a3aded2'}
+  - {seq: 4, filename: KR6v0460_004.yaml, hash: 'sha256:7eaa0d36e5a9e82809396c4c5f8309449a26af7fa925a0af2b34dd35dc87571d'}
+  - {seq: 5, filename: KR6v0460_005.yaml, hash: 'sha256:e10d983f4d7c8e7bdc8eee2b3973bc474e915ee204278e1c8fdf84c0bb98348f'}
+  - {seq: 6, filename: KR6v0460_006.yaml, hash: 'sha256:1541b88281ba836e6e13186a2458a6ccca852659fa96a7420f880e6954119130'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0460_000.markers.yaml, hash: 'sha256:ffada150a46ef75a0f9c72af2db5d5a01f489afe848687e37b8ac4ce2b927138'}
+  - {seq: 1, role: markers, filename: assets/KR6v0460_001.markers.yaml, hash: 'sha256:9cfd93af55ecc4814641ed68a084c7c59fb1e685f44f641a9abc07e3e18703bc'}
+  - {seq: 2, role: markers, filename: assets/KR6v0460_002.markers.yaml, hash: 'sha256:969112422515ff5d564734d26327b1f66078cc66b17888f5fed4af3eec118a99'}
+  - {seq: 3, role: markers, filename: assets/KR6v0460_003.markers.yaml, hash: 'sha256:7262dafcb35d3c587e98d0401e772877f84bbadf787dc47799c6f16c819bab75'}
+  - {seq: 4, role: markers, filename: assets/KR6v0460_004.markers.yaml, hash: 'sha256:f945222d879d85cb8b6ab28088662f9eb2915fe50e68551cf627809cd00792d8'}
+  - {seq: 5, role: markers, filename: assets/KR6v0460_005.markers.yaml, hash: 'sha256:20b771cfeac9cff514a7fd63a5413ea78c210ec77c251ccdefc683c6e8c05b22'}
+  - {seq: 6, role: markers, filename: assets/KR6v0460_006.markers.yaml, hash: 'sha256:62fb3a76fbf51675255d8a20045bc7abc023e9736df85e8e1be02a9c408dd1cc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0460_CC_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 內容提要
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0460_CC_000-mulu-2
+    span:
+    - front
+    - 127
+    - 127
+  label: 後六卷還譯序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0460_CC_000-mulu-3
+    span:
+    - front
+    - 1305
+    - 1305
+  label: 例言
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0460_CC_000-mulu-4
+    span:
+    - front
+    - 1709
+    - 1709
+  label: 卷第三十四科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0460_CC_000-mulu-5
+    span:
+    - front
+    - 2269
+    - 2269
+  label: 卷第三十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0460_CC_000-mulu-6
+    span:
+    - front
+    - 2269
+    - 2269
+  label: 科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0460_CC_001-juan-start
+    span:
+    - body
+    - 0
+    - 7618
+  label: 解深密經疏卷第三十五
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0460_CC_001-mulu-1
+    span:
+    - body
+    - 31
+    - 31
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0460_CC_001-mulu-2
+    span:
+    - body
+    - 6736
+    - 6736
+  label: 二十九事名目表
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0460_CC_001-mulu-3
+    span:
+    - body
+    - 7152
+    - 7152
+  label: 卷第三十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0460_CC_001-mulu-4
+    span:
+    - body
+    - 7152
+    - 7152
+  label: 科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0460_CC_002-juan-start
+    span:
+    - body
+    - 0
+    - 7491
+  label: 解深密經疏卷第三十六
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0460_CC_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0460_CC_002-mulu-2
+    span:
+    - body
+    - 6952
+    - 6952
+  label: 卷第三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0460_CC_002-mulu-3
+    span:
+    - body
+    - 6952
+    - 6952
+  label: 科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0460_CC_003-juan-start
+    span:
+    - body
+    - 0
+    - 7065
+  label: 解深密經疏卷第三十七
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0460_CC_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0460_CC_003-mulu-2
+    span:
+    - body
+    - 6689
+    - 6689
+  label: 卷第三十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0460_CC_003-mulu-3
+    span:
+    - body
+    - 6689
+    - 6689
+  label: 科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0460_CC_004-juan-start
+    span:
+    - body
+    - 0
+    - 8087
+  label: 解深密經疏卷第三十八
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0460_CC_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0460_CC_004-mulu-2
+    span:
+    - body
+    - 7593
+    - 7593
+  label: 卷第三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0460_CC_004-mulu-3
+    span:
+    - body
+    - 7593
+    - 7593
+  label: 科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0460_CC_005-juan-start
+    span:
+    - body
+    - 0
+    - 7018
+  label: 解深密經疏卷第三十九
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0460_CC_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0460_CC_005-mulu-2
+    span:
+    - body
+    - 6396
+    - 6396
+  label: 卷第四十
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0460_CC_005-mulu-3
+    span:
+    - body
+    - 6396
+    - 6396
+  label: 科目
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0460_CC_006-juan-start
+    span:
+    - body
+    - 0
+    - 7455
+  label: 解深密經疏卷第四十
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0460_CC_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 本文
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6v0460_CC_006-mulu-2
+    span:
+    - body
+    - 6560
+    - 6560
+  label: 地波羅密多品第七補譯
+  type: mulu
+  level: 1
+hash: sha256:856ee6436510067025ad612717cf1ceaa2e2bedcc7b2b3c31e741b9c2298697d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
