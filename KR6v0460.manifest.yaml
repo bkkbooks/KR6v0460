@@ -18,7 +18,7 @@ editions:
 - short: CC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0460_000.yaml, hash: 'sha256:38c127ac63d70519999c4acbb3d0e824cf08c980b4e32bde6ebeb78e0d0c8531'}
+  - {seq: 0, filename: KR6v0460_000.yaml, hash: 'sha256:5790fe872fe8cb235e0a0ea19c46ad4554555729643d1fc532ed43dca2024273'}
   - {seq: 1, filename: KR6v0460_001.yaml, hash: 'sha256:d075b55c969bca57dade7e6755cb1e4452c05dd851e024324baf415760b1e475'}
   - {seq: 2, filename: KR6v0460_002.yaml, hash: 'sha256:3429e6edbd4ecb239bc8462b26e1a25d085c0e19b334cb4d58c0c06e7beab842'}
   - {seq: 3, filename: KR6v0460_003.yaml, hash: 'sha256:b0b1ecbdc54862bdbd273f9eda1c54baf5d508b07d0c5daf12419f3f99aec0ed'}
@@ -26,7 +26,7 @@ assets:
   - {seq: 5, filename: KR6v0460_005.yaml, hash: 'sha256:b29c68b32ace31db7d8745b983b7ba3ebe98486e964b33f0a7ce928e2ae4b9c5'}
   - {seq: 6, filename: KR6v0460_006.yaml, hash: 'sha256:8cd25438d61104bef9dd940d466653aea6ce180553c481d906fb9b3d10bc614c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0460_000.markers.yaml, hash: 'sha256:14bce5ff1aa0938e9b389398f290fbc412ba21fce21cb0bda5d824c87c90216d'}
+  - {seq: 0, role: markers, filename: assets/KR6v0460_000.markers.yaml, hash: 'sha256:6fc3be35a473db628cb6160e73a8ae815f212764bf2ea72808c36b02fc1d0166'}
   - {seq: 1, role: markers, filename: assets/KR6v0460_001.markers.yaml, hash: 'sha256:69f5d11ab06eb3f72dbbdd290e540061a7149926b79ccec0a70cd0b15c9305db'}
   - {seq: 2, role: markers, filename: assets/KR6v0460_002.markers.yaml, hash: 'sha256:aa4fb917416a20084f082d88fe52337a6fab241c1c663612f1e821eeab82f5a3'}
   - {seq: 3, role: markers, filename: assets/KR6v0460_003.markers.yaml, hash: 'sha256:88bd9027ed3704fe0fe8a92ae0bcd92402e6ddbdc3bb90e051cc539fac7af950'}
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0460_CC_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 內容提要
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0460_CC_000-mulu-2
     span:
-    - front
+    - body
     - 127
     - 127
   label: 後六卷還譯序
@@ -58,7 +58,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0460_CC_000-mulu-3
     span:
-    - front
+    - body
     - 1305
     - 1305
   label: 例言
@@ -68,7 +68,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0460_CC_000-mulu-4
     span:
-    - front
+    - body
     - 1709
     - 1709
   label: 卷第三十四科目
@@ -78,7 +78,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0460_CC_000-mulu-5
     span:
-    - front
+    - body
     - 2269
     - 2269
   label: 卷第三十五
@@ -88,7 +88,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0460_CC_000-mulu-6
     span:
-    - front
+    - body
     - 2269
     - 2269
   label: 科目
@@ -334,7 +334,7 @@ table_of_contents:
   label: 地波羅密多品第七補譯
   type: mulu
   level: 1
-hash: sha256:43cee6099f1826e0b83fab2074393b3795d5e181620d69b3b23d776fd7a05c06
+hash: sha256:63e04641fdba33850c64f0e86e953e57a013ecd2a822ea113909a9eae40439e8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
